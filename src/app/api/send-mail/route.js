@@ -86,7 +86,7 @@ export async function POST(request) {
     // Send email
     const emailOptions = {
       from: `"Magnific Search" <aaran@magnificsearch.com>`,
-      to: ["demoacc6272@gmail.com"], 
+      to: ["aaran@magnificsearch.com"], 
       subject: emailSubject,
       html: emailHtml,
     };
